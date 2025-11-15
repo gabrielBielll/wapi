@@ -3,7 +3,7 @@ FROM devlikeapro/waha:latest
 # Defina as variáveis de ambiente para a configuração do WAHA.
 # IMPORTANTE: A variável WHATSAPP_HOOK_URL deve ser substituída
 # no seu ambiente de produção (como o Render) pela URL do seu serviço de webhook.
-ENV WHATSAPP_HOOK_URL="http://your-webhook-service-url.com/webhook"
+ENV WHATSAPP_HOOK_URL="http://host.docker.internal:5678/webhook/webhook"
 ENV WHATSAPP_DEFAULT_ENGINE="GOWS"
 ENV WHATSAPP_HOOK_EVENTS="message"
 ENV WAHA_NO_API_KEY="true"
